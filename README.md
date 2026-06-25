@@ -57,7 +57,7 @@ Deployed a complete monitoring stack on Minikube using Helm charts. Built custom
 
 ## 📫 Connect with Me
 
-- 💼 [LinkedIn]([https://linkedin.com/in/lokesh-yadav](https://www.linkedin.com/in/lokesh-yadav-804281225/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bc6pYzaFxSSOULZAPltdshA%3D%3D))
+- 💼 [LinkedIn](https://www.linkedin.com/in/lokesh-yadav-804281225/)
 - 📧 lokeshdme025@gmail.com
 
 ---
